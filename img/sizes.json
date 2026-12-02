@@ -1,0 +1,86 @@
+{
+ "offshore-tuna-nj": [
+  1600,
+  1200
+ ],
+ "low-profile": [
+  300,
+  275
+ ],
+ "canyon-catch": [
+  1200,
+  1600
+ ],
+ "yellowfin-deck": [
+  800,
+  613
+ ],
+ "swordfish": [
+  600,
+  963
+ ],
+ "bigeye": [
+  600,
+  800
+ ],
+ "yellowfin-limit": [
+  600,
+  800
+ ],
+ "tuna-jig": [
+  337,
+  600
+ ],
+ "jumbo-bigeye": [
+  768,
+  1024
+ ],
+ "yellowfin": [
+  640,
+  480
+ ],
+ "mako": [
+  600,
+  523
+ ],
+ "mako-2": [
+  600,
+  402
+ ],
+ "over-under": [
+  1200,
+  1600
+ ],
+ "nj-tuna-offshore": [
+  1440,
+  1081
+ ],
+ "tuna-pair": [
+  1600,
+  1200
+ ],
+ "white-marlin": [
+  1600,
+  1200
+ ],
+ "dock-group-tuna": [
+  1600,
+  1200
+ ],
+ "dock-tuna-catch": [
+  1600,
+  1200
+ ],
+ "group-tuna-boat": [
+  1600,
+  1200
+ ],
+ "swordfish-night": [
+  1600,
+  1200
+ ],
+ "striper-big": [
+  300,
+  300
+ ]
+}
